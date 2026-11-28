@@ -1,18 +1,19 @@
 {% extends 'common/base.html' %}
+{% load i18n %}
 
-{% block title %}Delete Profile - BalkanPress{% endblock %}
+{% block title %}{% translate "Delete Profile" %} - BalkanPress{% endblock %}
 
 {% block content %}
 <div class="container">
     <div class="row justify-content-center">
         <div class="col-12 col-lg-8">
             <div class="d-flex justify-content-between align-items-center mb-4">
-                <h1 class="h3 mb-0">Delete Profile</h1>
-                <a href="{% url 'accounts:profile' %}" class="btn btn-outline-secondary btn-sm">Back to Profile</a>
+                <h1 class="h3 mb-0">{% translate "Delete Profile" %}</h1>
+                <a href="{% url 'accounts:profile' %}" class="btn btn-outline-secondary btn-sm">{% translate "Back to Profile" %}</a>
             </div>
 
             <div class="alert alert-warning">
-                This action cannot be undone. Your profile and related data will be removed.
+                {% translate "This action cannot be undone. Your profile and related data will be removed." %}
             </div>
 
             <div class="card shadow-sm">
@@ -39,8 +40,8 @@
                         {% endfor %}
 
                         <div class="d-flex gap-2">
-                            <button type="submit" class="btn btn-danger">Delete Profile</button>
-                            <a href="{% url 'accounts:profile' %}" class="btn btn-outline-secondary">Cancel</a>
+                            <button type="submit" class="btn btn-danger">{% translate "Delete Profile" %}</button>
+                            <a href="{% url 'accounts:profile' %}" class="btn btn-outline-secondary">{% translate "Cancel" %}</a>
                         </div>
                     </form>
                 </div>

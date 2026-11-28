@@ -1,7 +1,8 @@
 {% extends 'common/base.html' %}
+{% load i18n %}
 
 {% block title %}
-	Categories - BalkanPress
+	{% translate "Categories" %} - BalkanPress
 {% endblock %}
 
 {% block content %}
@@ -9,14 +10,14 @@
         <div class="d-flex justify-content-between align-items-center mb-4">
             <div>
                 <h1 class="h3 mb-1">
-                    Categories
+                    {% translate "Categories" %}
                 </h1>
                 <p class="text-muted mb-0">
-                    Browse all categories.
+                    {% translate "Browse all categories." %}
                 </p>
             </div>
             <a href="{% url 'categories:create' %}" class="btn btn-primary">
-                Create Category
+                {% translate "Create Category" %}
             </a>
         </div>
 
@@ -31,15 +32,15 @@
                                 </h2>
                                 <div class="mt-auto d-flex gap-2">
                                     <a href="{% url 'categories:category-articles' slug=category.slug %}" class="btn btn-outline-primary btn-sm">
-                                        View Articles
+                                        {% translate "View Articles" %}
                                     </a>
                                     {% if request.user.is_authenticated %}
                                         {% if category.author_id == request.user.id or request.user.is_staff or request.user.is_superuser %}
                                             <a href="{% url 'categories:edit' slug=category.slug %}" class="btn btn-outline-warning btn-sm">
-                                                Edit
+                                                {% translate "Edit" %}
                                             </a>
                                             <a href="{% url 'categories:delete' slug=category.slug %}" class="btn btn-outline-danger btn-sm">
-                                                Delete
+                                                {% translate "Delete" %}
                                             </a>
                                         {% endif %}
                                     {% endif %}
@@ -52,13 +53,13 @@
         {% else %}
             <div class="alert alert-light border text-center py-4">
                 <h2 class="h5 mb-2">
-                    No categories yet.
+                    {% translate "No categories yet." %}
                 </h2>
                 <p class="text-muted mb-3">
-                    Create your first category to organize articles.
+                    {% translate "Create your first category to organize articles." %}
                 </p>
                 <a href="{% url 'categories:create' %}" class="btn btn-primary btn-sm">
-                    Create Category
+                    {% translate "Create Category" %}
                 </a>
             </div>
         {% endif %}

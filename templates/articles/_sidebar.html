@@ -14,14 +14,14 @@
                         class="form-control"
                         type="search"
                         name="q"
-                        placeholder="{% translate 'Search articles...' %}"
+                        placeholder="{% translate "Search articles..." %}"
                         value="{{ request.GET.q|default:'' }}"
-                        aria-label="{% translate 'Search articles' %}"
+                        aria-label="{% translate "Search articles" %}"
                     >
                 </div>
 
                 <div class="col-12">
-                    <select class="form-select" name="category" aria-label="{% translate 'Filter by category' %}">
+                    <select class="form-select" name="category" aria-label="{% translate "Filter by category" %}">
                         <option value="">{% translate "All categories" %}</option>
 
                         {% for c in search_form.fields.category.queryset %}
@@ -34,7 +34,7 @@
                 </div>
 
                 <div class="col-12">
-                    <select class="form-select" name="tag" aria-label="{% translate 'Filter by tag' %}">
+                    <select class="form-select" name="tag" aria-label="{% translate "Filter by tag" %}">
                         <option value="">{% translate "All tags" %}</option>
 
                         {% for t in search_form.fields.tag.queryset %}
@@ -47,7 +47,7 @@
                 </div>
 
                 <div class="col-12">
-                    <select class="form-select" name="sort" aria-label="{% translate 'Sort articles' %}">
+                    <select class="form-select" name="sort" aria-label="{% translate "Sort articles" %}">
                         <option value="newest" {% if request.GET.sort == 'newest' or not request.GET.sort %}selected{% endif %}>
                             {% translate "Newest" %}
                         </option>
@@ -87,8 +87,8 @@
                     type="email"
                     name="email"
                     class="form-control"
-                    placeholder="{% translate 'Enter your email' %}"
-                    aria-label="{% translate 'Email address' %}"
+                    placeholder="{% translate "Enter your email" %}"
+                    aria-label="{% translate "Email address" %}"
                     required
                 >
 

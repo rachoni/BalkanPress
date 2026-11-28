@@ -1,7 +1,8 @@
 {% extends 'common/base.html' %}
+{% load i18n %}
 
 {% block title %}
-	Edit Tag - BalkanPress
+	{% translate "Edit Tag" %} - BalkanPress
 {% endblock %}
 
 {% block content %}
@@ -9,8 +10,8 @@
         <div class="row justify-content-center">
             <div class="col-12 col-lg-6">
                 <div class="d-flex justify-content-between align-items-center mb-4">
-                    <h1 class="h3 mb-0">Edit Tag</h1>
-                    <a href="{% url 'tags:list' %}" class="btn btn-outline-secondary btn-sm">Back to Tags</a>
+                    <h1 class="h3 mb-0">{% translate "Edit Tag" %}</h1>
+                    <a href="{% url 'tags:list' %}" class="btn btn-outline-secondary btn-sm">{% translate "Back to Tags" %}</a>
                 </div>
 
                 <div class="card shadow-sm">
@@ -27,7 +28,7 @@
                             {% endif %}
 
                             <div class="mb-3">
-                                <label for="{{ form.name.id_for_label }}" class="form-label">Tag Name</label>
+                                <label for="{{ form.name.id_for_label }}" class="form-label">{% translate "Tag Name" %}</label>
                                 {{ form.name }}
                                 {% if form.name.help_text %}
                                 	<div class="form-text">
@@ -43,10 +44,10 @@
 
                             <div class="d-flex gap-2">
                                 <button type="submit" class="btn btn-warning">
-                                    Save Changes
+                                    {% translate "Save Changes" %}
                                 </button>
                                 <a href="{% url 'tags:list' %}" class="btn btn-outline-secondary">
-                                    Cancel
+                                    {% translate "Cancel" %}
                                 </a>
                             </div>
                         </form>

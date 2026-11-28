@@ -4,7 +4,7 @@
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
     <div class="container">
         <a class="navbar-brand fw-bold me-lg-4" href="{% url 'articles:list' %}">
-            <img src="{% static 'images/logo.png' %}" alt="BalkanPress logo" height="50" class="me-2">
+            <img src="{% static 'images/logo.png' %}" alt="{% translate "BalkanPress logo" %}" height="50" class="me-2">
             BalkanPress
         </a>
 
@@ -74,7 +74,7 @@
 
                     <select name="language"
                             class="form-select form-select-sm"
-                            aria-label="{% translate 'Select language' %}"
+                            aria-label="{% translate "Select language" %}"
                             onchange="this.form.submit()">
                         {% for language in languages %}
                             <option value="{{ language.code }}"

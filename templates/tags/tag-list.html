@@ -1,4 +1,5 @@
 {% extends 'common/base.html' %}
+{% load i18n %}
 
 {% block title %}
 	Tags - BalkanPress
@@ -9,14 +10,14 @@
         <div class="d-flex justify-content-between align-items-center mb-4">
             <div>
                 <h1 class="h3 mb-1">
-                    Tags
+                    {% translate "Tags" %}
                 </h1>
                 <p class="text-muted mb-0">
-                    Browse all tags.
+                    {% translate "Browse all tags." %}
                 </p>
             </div>
             <a href="{% url 'tags:create' %}" class="btn btn-primary">
-                Create Tag
+                {% translate "Create Tag" %}
             </a>
         </div>
 
@@ -31,15 +32,15 @@
                                 </h2>
                                 <div class="mt-auto d-flex gap-2">
                                     <a href="{% url 'tags:tag-articles' slug=tag.slug %}" class="btn btn-outline-primary btn-sm">
-                                        View Articles
+                                        {% translate "View Articles" %}
                                     </a>
                                     {% if request.user.is_authenticated %}
                                         {% if tag.author_id == request.user.id or request.user.is_staff or request.user.is_superuser %}
                                             <a href="{% url 'tags:edit' slug=tag.slug %}" class="btn btn-outline-warning btn-sm">
-                                                Edit
+                                                {% translate "Edit" %}
                                             </a>
                                             <a href="{% url 'tags:delete' slug=tag.slug %}" class="btn btn-outline-danger btn-sm">
-                                                Delete
+                                                {% translate "Delete" %}
                                             </a>
                                         {% endif %}
                                     {% endif %}
@@ -52,13 +53,13 @@
         {% else %}
             <div class="alert alert-light border text-center py-4">
                 <h2 class="h5 mb-2">
-                    No tags yet.
+                    {% translate "No tags yet." %}
                 </h2>
                 <p class="text-muted mb-3">
-                    Create your first tag to classify articles
+                    {% translate "Create your first tag to classify articles" %}
                 </p>
                 <a href="{% url 'tags:create' %}" class="btn btn-primary btn-sm">
-                    Create Tag
+                    {% translate "Create Tag" %}
                 </a>
             </div>
         {% endif %}

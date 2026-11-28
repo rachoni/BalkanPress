@@ -1,17 +1,52 @@
+{% load i18n %}
 <div class="card shadow-sm">
     <div class="card-body">
-        <h3 class="h6 mb-2">Weather (Bulgaria)</h3>
-        <p id="weather-city" class="mb-1 fw-semibold small">Loading city...</p>
+        <h3 class="h6 mb-2">{% translate "Weather (Bulgaria)" %}</h3>
+        <p id="weather-city" class="mb-1 fw-semibold small">{% translate "Loading city..." %}</p>
         <p class="mb-1 text-muted small">
             <span id="weather-icon-current" class="me-1" aria-hidden="true">⏳</span>
-            <span id="weather-current">Loading current weather...</span>
+            <span id="weather-current">{% translate "Loading current weather..." %}</span>
         </p>
         <p class="mb-0 text-muted small">
             <span id="weather-icon-tomorrow" class="me-1" aria-hidden="true">⏳</span>
-            <span id="weather-tomorrow">Loading forecast...</span>
+            <span id="weather-tomorrow">{% translate "Loading forecast..." %}</span>
         </p>
     </div>
 </div>
+
+{% translate "Clear sky" as weather_clear_sky %}
+{% translate "Mainly clear" as weather_mainly_clear %}
+{% translate "Partly cloudy" as weather_partly_cloudy %}
+{% translate "Overcast" as weather_overcast %}
+{% translate "Fog" as weather_fog %}
+{% translate "Rime fog" as weather_rime_fog %}
+{% translate "Light drizzle" as weather_light_drizzle %}
+{% translate "Drizzle" as weather_drizzle %}
+{% translate "Dense drizzle" as weather_dense_drizzle %}
+{% translate "Freezing drizzle" as weather_freezing_drizzle %}
+{% translate "Dense freezing drizzle" as weather_dense_freezing_drizzle %}
+{% translate "Slight rain" as weather_slight_rain %}
+{% translate "Rain" as weather_rain %}
+{% translate "Heavy rain" as weather_heavy_rain %}
+{% translate "Freezing rain" as weather_freezing_rain %}
+{% translate "Heavy freezing rain" as weather_heavy_freezing_rain %}
+{% translate "Slight snow" as weather_slight_snow %}
+{% translate "Snow" as weather_snow %}
+{% translate "Heavy snow" as weather_heavy_snow %}
+{% translate "Snow grains" as weather_snow_grains %}
+{% translate "Rain showers" as weather_rain_showers %}
+{% translate "Heavy rain showers" as weather_heavy_rain_showers %}
+{% translate "Violent rain showers" as weather_violent_rain_showers %}
+{% translate "Snow showers" as weather_snow_showers %}
+{% translate "Heavy snow showers" as weather_heavy_snow_showers %}
+{% translate "Thunderstorm" as weather_thunderstorm %}
+{% translate "Thunderstorm with hail" as weather_thunderstorm_hail %}
+{% translate "Strong thunderstorm with hail" as weather_strong_thunderstorm_hail %}
+{% translate "Unknown" as weather_unknown %}
+{% translate "Now:" as weather_now_label %}
+{% translate "Tomorrow:" as weather_tomorrow_label %}
+{% translate "Weather data is currently unavailable." as weather_weather_unavailable %}
+{% translate "Please try again later." as weather_try_again_later %}
 
 <script>
     (function () {
@@ -57,34 +92,34 @@
         ];
 
         const weatherCodes = {
-            0: 'Clear sky',
-            1: 'Mainly clear',
-            2: 'Partly cloudy',
-            3: 'Overcast',
-            45: 'Fog',
-            48: 'Rime fog',
-            51: 'Light drizzle',
-            53: 'Drizzle',
-            55: 'Dense drizzle',
-            56: 'Freezing drizzle',
-            57: 'Dense freezing drizzle',
-            61: 'Slight rain',
-            63: 'Rain',
-            65: 'Heavy rain',
-            66: 'Freezing rain',
-            67: 'Heavy freezing rain',
-            71: 'Slight snow',
-            73: 'Snow',
-            75: 'Heavy snow',
-            77: 'Snow grains',
-            80: 'Rain showers',
-            81: 'Heavy rain showers',
-            82: 'Violent rain showers',
-            85: 'Snow showers',
-            86: 'Heavy snow showers',
-            95: 'Thunderstorm',
-            96: 'Thunderstorm with hail',
-            99: 'Strong thunderstorm with hail'
+            0: "{{ weather_clear_sky|escapejs }}",
+            1: "{{ weather_mainly_clear|escapejs }}",
+            2: "{{ weather_partly_cloudy|escapejs }}",
+            3: "{{ weather_overcast|escapejs }}",
+            45: "{{ weather_fog|escapejs }}",
+            48: "{{ weather_rime_fog|escapejs }}",
+            51: "{{ weather_light_drizzle|escapejs }}",
+            53: "{{ weather_drizzle|escapejs }}",
+            55: "{{ weather_dense_drizzle|escapejs }}",
+            56: "{{ weather_freezing_drizzle|escapejs }}",
+            57: "{{ weather_dense_freezing_drizzle|escapejs }}",
+            61: "{{ weather_slight_rain|escapejs }}",
+            63: "{{ weather_rain|escapejs }}",
+            65: "{{ weather_heavy_rain|escapejs }}",
+            66: "{{ weather_freezing_rain|escapejs }}",
+            67: "{{ weather_heavy_freezing_rain|escapejs }}",
+            71: "{{ weather_slight_snow|escapejs }}",
+            73: "{{ weather_snow|escapejs }}",
+            75: "{{ weather_heavy_snow|escapejs }}",
+            77: "{{ weather_snow_grains|escapejs }}",
+            80: "{{ weather_rain_showers|escapejs }}",
+            81: "{{ weather_heavy_rain_showers|escapejs }}",
+            82: "{{ weather_violent_rain_showers|escapejs }}",
+            85: "{{ weather_snow_showers|escapejs }}",
+            86: "{{ weather_heavy_snow_showers|escapejs }}",
+            95: "{{ weather_thunderstorm|escapejs }}",
+            96: "{{ weather_thunderstorm_hail|escapejs }}",
+            99: "{{ weather_strong_thunderstorm_hail|escapejs }}"
         };
 
         function iconForCode(code) {
@@ -124,26 +159,26 @@
         function renderWeather(city, data) {
             const currentTemp = data.current && data.current.temperature_2m;
             const currentCode = data.current && data.current.weather_code;
-            const currentText = weatherCodes[currentCode] || 'Unknown';
+            const currentText = weatherCodes[currentCode] || "{{ weather_unknown|escapejs }}";
 
             const tomorrowMax = data.daily && data.daily.temperature_2m_max && data.daily.temperature_2m_max[1];
             const tomorrowMin = data.daily && data.daily.temperature_2m_min && data.daily.temperature_2m_min[1];
             const tomorrowCode = data.daily && data.daily.weather_code && data.daily.weather_code[1];
-            const tomorrowText = weatherCodes[tomorrowCode] || 'Unknown';
+            const tomorrowText = weatherCodes[tomorrowCode] || "{{ weather_unknown|escapejs }}";
 
             cityElement.textContent = city.name;
             currentIconElement.textContent = iconForCode(currentCode);
             tomorrowIconElement.textContent = iconForCode(tomorrowCode);
-            currentElement.textContent = 'Now: ' + currentTemp + '°C, ' + currentText;
-            tomorrowElement.textContent = 'Tomorrow: ' + tomorrowMin + '°C / ' + tomorrowMax + '°C, ' + tomorrowText;
+            currentElement.textContent = "{{ weather_now_label|escapejs }} " + currentTemp + '°C, ' + currentText;
+            tomorrowElement.textContent = "{{ weather_tomorrow_label|escapejs }} " + tomorrowMin + '°C / ' + tomorrowMax + '°C, ' + tomorrowText;
         }
 
         function renderError(city) {
             cityElement.textContent = city.name;
             currentIconElement.textContent = '⚠️';
             tomorrowIconElement.textContent = '⚠️';
-            currentElement.textContent = 'Weather data is currently unavailable.';
-            tomorrowElement.textContent = 'Please try again later.';
+            currentElement.textContent = "{{ weather_weather_unavailable|escapejs }}";
+            tomorrowElement.textContent = "{{ weather_try_again_later|escapejs }}";
         }
 
         function showCityWeather() {

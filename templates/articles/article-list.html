@@ -1,15 +1,16 @@
 {% extends 'common/base.html' %}
+{% load i18n %}
 {% load article_extras %}
 
 {% block title %}
 	{% if is_search %}
-		Search Results - BalkanPress
+		{% translate "Search Results" %} - BalkanPress
     {% elif filter_type == 'category' %}
-        Category: {{ filter_object.name }} - BalkanPress
+        {% blocktranslate with category_name=filter_object.name %}Category: {{ category_name }} - BalkanPress{% endblocktranslate %}
     {% elif filter_type == 'tag' %}
-        Tag: {{ filter_object.name }} - BalkanPress
+        {% blocktranslate with tag_name=filter_object.name %}Tag: {{ tag_name }} - BalkanPress{% endblocktranslate %}
     {% else %}
-        Articles - BalkanPress
+        {% translate "Articles" %} - BalkanPress
 	{% endif %}
 {% endblock %}
 
@@ -18,42 +19,42 @@
         <div class="mb-2">
             {% if is_search %}
                 <h1 class="h3 mb-1">
-                    Search Results
+                    {% translate "Search Results" %}
                 </h1>
                 <p class="text-muted mb-0">
                     {% if search_query %}
-                        Query: "{{ search_query }}"
+                        {% blocktranslate with query=search_query %}Query: "{{ query }}"{% endblocktranslate %}
                     {% else %}
-                        No search query provided.
+                        {% translate "No search query provided." %}
                     {% endif %}
                 </p>
             {% elif filter_type == 'category' %}
                 <h1 class="h3 mb-1">
-                    Category: {{ filter_object.name }}
+                    {% blocktranslate with category_name=filter_object.name %}Category: {{ category_name }}{% endblocktranslate %}
                 </h1>
                 <p class="text-muted mb-0">
-                    Published articles in this category.
+                    {% translate "Published articles in this category." %}
                 </p>
             {% elif filter_type == 'tag' %}
                 <h1 class="h3 mb-1">
-                    Tag: {{ filter_object.name }}
+                    {% blocktranslate with tag_name=filter_object.name %}Tag: {{ tag_name }}{% endblocktranslate %}
                 </h1>
                 <p class="text-muted mb-0">
-                    Published articles with this tag.
+                    {% translate "Published articles with this tag." %}
                 </p>
             {% else %}
                 <h1 class="h3 mb-1">
-                    Latest Articles
+                    {% translate "Latest Articles" %}
                 </h1>
                 <p class="text-muted mb-0">
-                    Fresh content from BalkanPress.
+                    {% translate "Fresh content from BalkanPress." %}
                 </p>
             {% endif %}
         </div>
 
         <div class="mb-4">
             <a href="{% url 'articles:create' %}" class="btn btn-primary">
-                Create Article
+                {% translate "Create Article" %}
             </a>
         </div>
 
@@ -76,7 +77,7 @@
                                         </h2>
 
                                         <p class="text-muted small mb-2">
-                                            {{ article.created_at|date:"M d, Y" }} | By {{ article.author.username }} | {{ article.content|reading_time }} min read | {{ article.content|word_count }} words
+                                            {{ article.created_at|date:"M d, Y" }} | {% blocktranslate with author=article.author.username read_time=article.content|reading_time word_count=article.content|word_count %}By {{ author }} | {{ read_time }} min read | {{ word_count }} words{% endblocktranslate %}
                                         </p>
 
                                         <p class="card-text">
@@ -98,7 +99,7 @@
                                                 </a>
                                             {% empty %}
                                                 <span class="text-muted small">
-                                                    No tags
+                                                    {% translate "No tags" %}
                                                 </span>
                                             {% endfor %}
                                         </div>
@@ -106,7 +107,7 @@
 
                                     <div class="card-footer bg-white border-0 pt-0 pb-3 px-3">
                                         <a href="{% url 'articles:detail' slug=article.slug %}" class="btn btn-outline-primary btn-sm">
-                                            Read More
+                                            {% translate "Read More" %}
                                         </a>
                                     </div>
                                 </article>
@@ -115,36 +116,36 @@
                     </div>
 
                     {% if is_paginated %}
-                        <nav class="mt-4" aria-label="Pagination">
+                        <nav class="mt-4" aria-label="{% translate "Pagination" %}">
                             <ul class="pagination justify-content-center">
                                 {% if page_obj.has_previous %}
                                     <li class="page-item">
                                         <a class="page-link" href="?page=1{% if request.GET.q %}&q={{ request.GET.q }}{% endif %}{% if request.GET.category %}&category={{ request.GET.category }}{% endif %}{% if request.GET.tag %}&tag={{ request.GET.tag }}{% endif %}{% if request.GET.sort %}&sort={{ request.GET.sort }}{% endif %}">
-                                            First
+                                            {% translate "First" %}
                                         </a>
                                     </li>
                                     <li class="page-item">
                                         <a class="page-link" href="?page={{ page_obj.previous_page_number }}{% if request.GET.q %}&q={{ request.GET.q }}{% endif %}{% if request.GET.category %}&category={{ request.GET.category }}{% endif %}{% if request.GET.tag %}&tag={{ request.GET.tag }}{% endif %}{% if request.GET.sort %}&sort={{ request.GET.sort }}{% endif %}">
-                                            Previous
+                                            {% translate "Previous" %}
                                         </a>
                                     </li>
                                 {% endif %}
 
                                 <li class="page-item disabled">
                                     <span class="page-link">
-                                        Page {{ page_obj.number }} of {{ page_obj.paginator.num_pages }}
+                                        {% blocktranslate with page=page_obj.number total_pages=page_obj.paginator.num_pages %}Page {{ page }} of {{ total_pages }}{% endblocktranslate %}
                                     </span>
                                 </li>
 
                                 {% if page_obj.has_next %}
                                     <li class="page-item">
                                         <a class="page-link" href="?page={{ page_obj.next_page_number }}{% if request.GET.q %}&q={{ request.GET.q }}{% endif %}{% if request.GET.category %}&category={{ request.GET.category }}{% endif %}{% if request.GET.tag %}&tag={{ request.GET.tag }}{% endif %}{% if request.GET.sort %}&sort={{ request.GET.sort }}{% endif %}">
-                                            Next
+                                            {% translate "Next" %}
                                         </a>
                                     </li>
                                     <li class="page-item">
                                         <a class="page-link" href="?page={{ page_obj.paginator.num_pages }}{% if request.GET.q %}&q={{ request.GET.q }}{% endif %}{% if request.GET.category %}&category={{ request.GET.category }}{% endif %}{% if request.GET.tag %}&tag={{ request.GET.tag }}{% endif %}{% if request.GET.sort %}&sort={{ request.GET.sort }}{% endif %}">
-                                            Last
+                                            {% translate "Last" %}
                                         </a>
                                     </li>
                                 {% endif %}
@@ -154,13 +155,13 @@
                 {% else %}
                     <div class="alert alert-light border text-center py-4">
                         <h2 class="h5 mb-2">
-                            No articles found
+                            {% translate "No articles found" %}
                         </h2>
                         <p class="text-muted mb-3">
-                            There are no published articles matching this view yet.
+                            {% translate "There are no published articles matching this view yet." %}
                         </p>
                         <a href="{% url 'articles:create' %}" class="btn btn-primary btn-sm">
-                            Create First Article
+                            {% translate "Create First Article" %}
                         </a>
                     </div>
                 {% endif %}

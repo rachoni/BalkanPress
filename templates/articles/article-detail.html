@@ -1,4 +1,5 @@
 {% extends 'common/base.html' %}
+{% load i18n %}
 {% load article_extras %}
 
 {% block title %}
@@ -9,7 +10,7 @@
 	<div class="container">
         <div class="mb-3">
             <a href="{% url 'articles:list' %}" class="btn btn-outline-secondary btn-sm">
-                Back to Articles
+                {% translate "Back to Articles" %}
             </a>
         </div>
         <article class="card shadow-sm mb-4">
@@ -23,7 +24,7 @@
                 </h1>
 
                 <p class="text-muted small mb-3">
-                    {{ article.created_at|date:"M d, Y" }} | By {{ article.author.username }} | {{ article.content|reading_time }} min read | {{ article.content|word_count }} words
+                    {{ article.created_at|date:"M d, Y" }} | {% blocktranslate with author=article.author.username read_time=article.content|reading_time word_count=article.content|word_count %}By {{ author }} | {{ read_time }} min read | {{ word_count }} words{% endblocktranslate %}
                 </p>
 
                 <p class="lead mb-4">
@@ -49,17 +50,17 @@
                         </a>
                     {% empty %}
                     	<span class="text-muted small">
-                        No tags
+                        {% translate "No tags" %}
                         </span>
                     {% endfor %}
                 </div>
 
                 <div class="d-flex gap-2">
                     <a href="{% url 'articles:edit' slug=article.slug %}" class="btn btn-warning btn-sm">
-                        Edit
+                        {% translate "Edit" %}
                     </a>
                     <a href="{% url 'articles:delete' slug=article.slug %}" class="btn btn-danger btn-sm">
-                        Delete
+                        {% translate "Delete" %}
                     </a>
                 </div>
             </div>
@@ -67,7 +68,7 @@
 
         <section class="mb-4">
             <h2 class="h5 mb-3">
-                Comments ({{ comments|length }})
+                {% translate "Comments" %} ({{ comments|length }})
             </h2>
 
             {% if comments %}
@@ -90,14 +91,14 @@
                 </div>
             {% else %}
                 <p class="text-muted mb-0">
-                    No comments yet.
+                    {% translate "No comments yet." %}
                 </p>
             {% endif %}
         </section>
 
         <section>
             <h2 class="h5 mb-3">
-                Leave a Comment
+                {% translate "Leave a Comment" %}
             </h2>
 
             <form method="post" class="card card-body shadow-sm">
@@ -144,7 +145,7 @@
                 </div>
 
                 <button type="submit" class="btn btn-primary">
-                    Post Comment
+                    {% translate "Post Comment" %}
                 </button>
             </form>
         </section>
