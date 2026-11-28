@@ -1,0 +1,871 @@
+# BalkanPress Bulgarian Translation.
+# Copyright (C) 2026 Radoslav Raychev
+# This file is distributed under the same license as the BalkanPress package.
+# Radoslav Raychev, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: BalkanPress\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 21:53+0000\n"
+"PO-Revision-Date: 2026-11-28 20:35+0200\n"
+"Last-Translator: Radoslav Raychev\n"
+"Language-Team: Bulgarian\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: templates/accounts/login.html:4 templates/accounts/login.html:11
+#: templates/accounts/login.html:45 templates/common/partials/nav.html:97
+msgid "Login"
+msgstr "Вход"
+
+#: templates/accounts/login.html:12 templates/accounts/register.html:12
+msgid "Back to Home"
+msgstr "Към началната страница"
+
+#: templates/accounts/login.html:29 templates/accounts/profile-edit.html:30
+#: templates/accounts/register.html:29 templates/accounts/user-list.html:20
+msgid "Username"
+msgstr "Потребителско име"
+
+#: templates/accounts/login.html:37 templates/accounts/register.html:53
+msgid "Password"
+msgstr "Парола"
+
+#: templates/accounts/login.html:46 templates/accounts/register.html:11
+msgid "Create account"
+msgstr "Създай профил"
+
+#: templates/accounts/logout.html:4 templates/accounts/logout.html:11
+#: templates/accounts/logout.html:33 templates/common/partials/nav.html:90
+msgid "Logout"
+msgstr "Изход"
+
+#: templates/accounts/logout.html:12 templates/accounts/profile-delete.html:12
+#: templates/accounts/profile-edit.html:12
+msgid "Back to Profile"
+msgstr "Обратно към профила"
+
+#: templates/accounts/logout.html:17
+msgid "Are you sure you want to log out?"
+msgstr "Сигурни ли сте, че искате да излезете?"
+
+#: templates/accounts/logout.html:25
+msgid "I want to log out."
+msgstr "Искам да изляза."
+
+#: templates/accounts/logout.html:34 templates/accounts/profile-delete.html:44
+#: templates/accounts/profile-edit.html:102
+#: templates/accounts/user-delete.html:25
+#: templates/articles/article-create.html:147
+#: templates/articles/article-delete.html:109
+#: templates/articles/article-edit.html:116
+#: templates/categories/category-create.html:47
+#: templates/categories/category-delete.html:61
+#: templates/categories/category-edit.html:49 templates/tags/tag-create.html:50
+#: templates/tags/tag-delete.html:61 templates/tags/tag-edit.html:50
+msgid "Cancel"
+msgstr "Отказ"
+
+#: templates/accounts/profile-delete.html:4
+#: templates/accounts/profile-delete.html:11
+#: templates/accounts/profile-delete.html:43 templates/accounts/profile.html:15
+msgid "Delete Profile"
+msgstr "Изтрий профила"
+
+#: templates/accounts/profile-delete.html:16
+msgid ""
+"This action cannot be undone. Your profile and related data will be removed."
+msgstr ""
+"Това действие е необратимо. Вашият профил и свързаните с него данни ще бъдат "
+"премахнати."
+
+#: templates/accounts/profile-edit.html:4
+#: templates/accounts/profile-edit.html:11 templates/accounts/profile.html:14
+msgid "Edit Profile"
+msgstr "Редактирай профила"
+
+#: templates/accounts/profile-edit.html:38 templates/accounts/register.html:37
+#: templates/accounts/user-list.html:21
+msgid "Email"
+msgstr "Имейл"
+
+#: templates/accounts/profile-edit.html:48 templates/accounts/register.html:45
+#: templates/accounts/user-list.html:22
+msgid "Display name"
+msgstr "Екранно име"
+
+#: templates/accounts/profile-edit.html:56
+msgid "First name"
+msgstr "Собствено име"
+
+#: templates/accounts/profile-edit.html:66
+msgid "Last name"
+msgstr "Фамилия"
+
+#: templates/accounts/profile-edit.html:74 templates/accounts/profile.html:24
+msgid "Avatar"
+msgstr "Аватар"
+
+#: templates/accounts/profile-edit.html:83
+msgid "Bio"
+msgstr "Биография"
+
+#: templates/accounts/profile-edit.html:93
+msgid "I want to publish articles"
+msgstr "Искам да публикувам статии"
+
+#: templates/accounts/profile-edit.html:101
+msgid "Save changes"
+msgstr "Запази промените"
+
+#: templates/accounts/profile.html:3
+msgid "No email provided."
+msgstr "Няма добавен имейл."
+
+#: templates/accounts/profile.html:5 templates/accounts/profile.html:12
+#: templates/common/partials/nav.html:93
+msgid "Profile"
+msgstr "Профил"
+
+#: templates/accounts/profile.html:27
+msgid "No avatar"
+msgstr "Няма аватар"
+
+#: templates/accounts/profile.html:39
+msgid "No bio provided."
+msgstr "Няма добавена биография."
+
+#: templates/accounts/profile.html:44 templates/accounts/user-list.html:23
+msgid "Author"
+msgstr "Автор"
+
+#: templates/accounts/profile.html:44
+msgid "Reader"
+msgstr "Читател"
+
+#: templates/accounts/profile.html:47 templates/accounts/user-list.html:24
+msgid "Staff"
+msgstr "Персонал"
+
+#: templates/accounts/profile.html:47
+msgid "User"
+msgstr "Потребител"
+
+#: templates/accounts/profile.html:56 templates/accounts/user-list.html:10
+#: templates/articles/article-create.html:14
+#: templates/articles/article-detail.html:13
+msgid "Back to Articles"
+msgstr "Обратно към статиите"
+
+#: templates/accounts/register.html:4 templates/accounts/register.html:69
+#: templates/common/partials/nav.html:100
+msgid "Register"
+msgstr "Регистрация"
+
+#: templates/accounts/register.html:61
+msgid "Confirm password"
+msgstr "Потвърди паролата"
+
+#: templates/accounts/register.html:70
+msgid "Already have an account?"
+msgstr "Вече имате профил?"
+
+#: templates/accounts/user-delete.html:4 templates/accounts/user-delete.html:11
+#: templates/accounts/user-delete.html:24
+msgid "Delete User"
+msgstr "Изтрий потребителя"
+
+#: templates/accounts/user-delete.html:12
+msgid "Back to Users"
+msgstr "Обратно към потребителите"
+
+#: templates/accounts/user-delete.html:16
+#, python-format
+msgid ""
+"You are about to delete <strong>%(username)s</strong>. This action cannot be "
+"undone."
+msgstr ""
+"На път сте да изтриете <strong>%(username)s</strong>. Това действие е "
+"необратимо."
+
+#: templates/accounts/user-list.html:4 templates/accounts/user-list.html:9
+#: templates/common/partials/nav.html:44
+msgid "Users"
+msgstr "Потребители"
+
+#: templates/accounts/user-list.html:25
+msgid "Actions"
+msgstr "Действия"
+
+#: templates/accounts/user-list.html:36 templates/accounts/user-list.html:43
+msgid "Yes"
+msgstr "Да"
+
+#: templates/accounts/user-list.html:38 templates/accounts/user-list.html:45
+msgid "No"
+msgstr "Не"
+
+#: templates/accounts/user-list.html:49
+#: templates/articles/article-delete.html:108
+#: templates/articles/article-detail.html:63
+#: templates/categories/category-list.html:43 templates/tags/tag-list.html:43
+msgid "Delete"
+msgstr "Изтрий"
+
+#: templates/accounts/user-list.html:57
+msgid "No users found."
+msgstr "Няма намерени потребители."
+
+#: templates/articles/_sidebar.html:9
+msgid "Find Articles"
+msgstr "Търси статии"
+
+#: templates/articles/_sidebar.html:17
+msgid "Search articles..."
+msgstr "Търсене на статии..."
+
+#: templates/articles/_sidebar.html:19
+msgid "Search articles"
+msgstr "Търси статии"
+
+#: templates/articles/_sidebar.html:24
+msgid "Filter by category"
+msgstr "Филтриране по категория"
+
+#: templates/articles/_sidebar.html:25
+msgid "All categories"
+msgstr "Всички категории"
+
+#: templates/articles/_sidebar.html:37
+msgid "Filter by tag"
+msgstr "Филтриране по таг"
+
+#: templates/articles/_sidebar.html:38
+msgid "All tags"
+msgstr "Всички тагове"
+
+#: templates/articles/_sidebar.html:50
+msgid "Sort articles"
+msgstr "Сортиране на статии"
+
+#: templates/articles/_sidebar.html:52
+msgid "Newest"
+msgstr "Най-нови"
+
+#: templates/articles/_sidebar.html:55
+msgid "Oldest"
+msgstr "Най-стари"
+
+#: templates/articles/_sidebar.html:58
+msgid "Title A-Z"
+msgstr "Заглавие А-Я"
+
+#: templates/articles/_sidebar.html:61
+msgid "Title Z-A"
+msgstr "Заглавие Я-А"
+
+#: templates/articles/_sidebar.html:64
+msgid "Most Commented"
+msgstr "Най-коментирани"
+
+#: templates/articles/_sidebar.html:71
+msgid "Go"
+msgstr "Търси"
+
+#: templates/articles/_sidebar.html:80
+msgid "Newsletter"
+msgstr "Бюлетин"
+
+#: templates/articles/_sidebar.html:90
+msgid "Enter your email"
+msgstr "Въведете вашия имейл"
+
+#: templates/articles/_sidebar.html:91
+msgid "Email address"
+msgstr "Имейл адрес"
+
+#: templates/articles/_sidebar.html:96
+msgid "Subscribe"
+msgstr "Абонирай се"
+
+#: templates/articles/_sidebar.html:104
+msgid "Quick Stats"
+msgstr "Бърза статистика"
+
+#: templates/articles/_sidebar.html:108
+msgid "Published Articles"
+msgstr "Публикувани статии"
+
+#: templates/articles/_sidebar.html:112
+#: templates/articles/article-create.html:98
+#: templates/articles/article-delete.html:71
+#: templates/articles/article-edit.html:83
+#: templates/categories/category-list.html:5
+#: templates/categories/category-list.html:13
+#: templates/common/partials/nav.html:29
+msgid "Categories"
+msgstr "Категории"
+
+#: templates/articles/_sidebar.html:116
+#: templates/articles/article-create.html:115
+#: templates/articles/article-delete.html:79
+#: templates/articles/article-edit.html:94
+#: templates/common/partials/nav.html:36 templates/tags/tag-list.html:5
+#: templates/tags/tag-list.html:13
+msgid "Tags"
+msgstr "Тагове"
+
+#: templates/articles/_sidebar.html:120
+msgid "Approved Comments"
+msgstr "Одобрени коментари"
+
+#: templates/articles/_sidebar.html:125
+msgid "Trending Categories"
+msgstr "Популярни категории"
+
+#: templates/articles/_sidebar.html:136
+msgid "No trending categories yet."
+msgstr "Все още няма популярни категории."
+
+#: templates/articles/_sidebar.html:140
+msgid "Trending Tags"
+msgstr "Популярни тагове"
+
+#: templates/articles/_sidebar.html:151
+msgid "No trending tags yet."
+msgstr "Все още няма популярни тагове."
+
+#: templates/articles/_sidebar.html:159
+msgid "Latest Comments"
+msgstr "Последни коментари"
+
+#: templates/articles/_sidebar.html:168
+msgid "on"
+msgstr "към"
+
+#: templates/articles/_sidebar.html:172
+msgid "No approved comments yet."
+msgstr "Все още няма одобрени коментари."
+
+#: templates/articles/article-create.html:5
+#: templates/articles/article-create.html:13
+#: templates/articles/article-list.html:57
+msgid "Create Article"
+msgstr "Създай статия"
+
+#: templates/articles/article-create.html:31
+#: templates/articles/article-delete.html:39
+#: templates/articles/article-edit.html:35
+msgid "Title"
+msgstr "Заглавие"
+
+#: templates/articles/article-create.html:47
+msgid "Featured Images"
+msgstr "Основни изображения"
+
+#: templates/articles/article-create.html:64
+#: templates/articles/article-delete.html:55
+#: templates/articles/article-edit.html:59
+msgid "Summary"
+msgstr "Резюме"
+
+#: templates/articles/article-create.html:81
+#: templates/articles/article-delete.html:63
+#: templates/articles/article-edit.html:72
+msgid "Content"
+msgstr "Съдържание"
+
+#: templates/articles/article-create.html:133
+msgid "Publish immediately"
+msgstr "Публикувай веднага"
+
+#: templates/articles/article-create.html:144
+#: templates/categories/category-create.html:46
+#: templates/tags/tag-create.html:47
+msgid "Create"
+msgstr "Създай"
+
+#: templates/articles/article-delete.html:5
+#: templates/articles/article-delete.html:14
+msgid "Delete Article"
+msgstr "Изтрий статията"
+
+#: templates/articles/article-delete.html:17
+#: templates/articles/article-edit.html:17
+msgid "Back to Article"
+msgstr "Обратно към статията"
+
+#: templates/articles/article-delete.html:22
+msgid "You are about to delete this article. This action cannot be undone."
+msgstr "На път сте да изтриете тази статия. Това действие е необратимо."
+
+#: templates/articles/article-delete.html:47
+#: templates/articles/article-edit.html:46
+msgid "Featured Image"
+msgstr "Основно изображение"
+
+#: templates/articles/article-delete.html:87
+msgid "Published"
+msgstr "Публикувана"
+
+#: templates/articles/article-detail.html:27
+#: templates/articles/article-list.html:80
+#, python-format
+msgid "By %(author)s | %(read_time)s min read | %(word_count)s words"
+msgstr "От %(author)s | %(read_time)s мин. четене | %(word_count)s думи"
+
+#: templates/articles/article-detail.html:53
+#: templates/articles/article-list.html:102
+msgid "No tags"
+msgstr "Няма тагове"
+
+#: templates/articles/article-detail.html:60
+#: templates/categories/category-list.html:40 templates/tags/tag-list.html:40
+msgid "Edit"
+msgstr "Редактирай"
+
+#: templates/articles/article-detail.html:71
+msgid "Comments"
+msgstr "Коментари"
+
+#: templates/articles/article-detail.html:94
+msgid "No comments yet."
+msgstr "Все още няма коментари."
+
+#: templates/articles/article-detail.html:101
+msgid "Leave a Comment"
+msgstr "Напиши коментар"
+
+#: templates/articles/article-detail.html:148
+msgid "Post Comment"
+msgstr "Публикувай коментар"
+
+#: templates/articles/article-edit.html:5
+#: templates/articles/article-edit.html:14
+msgid "Edit Article"
+msgstr "Редактирай статията"
+
+#: templates/articles/article-edit.html:107
+msgid "Publish"
+msgstr "Публикувай"
+
+#: templates/articles/article-edit.html:115
+#: templates/categories/category-edit.html:47 templates/tags/tag-edit.html:47
+msgid "Save Changes"
+msgstr "Запази промените"
+
+#: templates/articles/article-list.html:7
+#: templates/articles/article-list.html:22
+msgid "Search Results"
+msgstr "Резултати от търсенето"
+
+#: templates/articles/article-list.html:9
+#, python-format
+msgid "Category: %(category_name)s - BalkanPress"
+msgstr "Категория: %(category_name)s - BalkanPress"
+
+#: templates/articles/article-list.html:11
+#, python-format
+msgid "Tag: %(tag_name)s - BalkanPress"
+msgstr "Таг: %(tag_name)s - BalkanPress"
+
+#: templates/articles/article-list.html:13
+#: templates/common/partials/nav.html:22
+msgid "Articles"
+msgstr "Статии"
+
+#: templates/articles/article-list.html:26
+#, python-format
+msgid "Query: \"%(query)s\""
+msgstr "Търсене: \"%(query)s\""
+
+#: templates/articles/article-list.html:28
+msgid "No search query provided."
+msgstr "Не е въведена заявка за търсене."
+
+#: templates/articles/article-list.html:33
+#, python-format
+msgid "Category: %(category_name)s"
+msgstr "Категория: %(category_name)s"
+
+#: templates/articles/article-list.html:36
+msgid "Published articles in this category."
+msgstr "Публикувани статии в тази категория."
+
+#: templates/articles/article-list.html:40
+#, python-format
+msgid "Tag: %(tag_name)s"
+msgstr "Таг: %(tag_name)s"
+
+#: templates/articles/article-list.html:43
+msgid "Published articles with this tag."
+msgstr "Публикувани статии с този таг."
+
+#: templates/articles/article-list.html:47
+msgid "Latest Articles"
+msgstr "Последни статии"
+
+#: templates/articles/article-list.html:50
+msgid "Fresh content from BalkanPress."
+msgstr "Актуално съдържание от BalkanPress."
+
+#: templates/articles/article-list.html:110
+msgid "Read More"
+msgstr "Прочети повече"
+
+#: templates/articles/article-list.html:119
+msgid "Pagination"
+msgstr "Странициране"
+
+#: templates/articles/article-list.html:124
+msgid "First"
+msgstr "Първа"
+
+#: templates/articles/article-list.html:129
+msgid "Previous"
+msgstr "Предишна"
+
+#: templates/articles/article-list.html:136
+#, python-format
+msgid "Page %(page)s of %(total_pages)s"
+msgstr "Страница %(page)s от %(total_pages)s"
+
+#: templates/articles/article-list.html:143
+msgid "Next"
+msgstr "Следваща"
+
+#: templates/articles/article-list.html:148
+msgid "Last"
+msgstr "Последна"
+
+#: templates/articles/article-list.html:158
+msgid "No articles found"
+msgstr "Няма намерени статии"
+
+#: templates/articles/article-list.html:161
+msgid "There are no published articles matching this view yet."
+msgstr "Все още няма публикувани статии, отговарящи на този критерий."
+
+#: templates/articles/article-list.html:164
+msgid "Create First Article"
+msgstr "Създай първата статия"
+
+#: templates/categories/category-create.html:5
+#: templates/categories/category-create.html:13
+#: templates/categories/category-list.html:20
+#: templates/categories/category-list.html:62
+msgid "Create Category"
+msgstr "Създай категория"
+
+#: templates/categories/category-create.html:14
+#: templates/categories/category-delete.html:14
+#: templates/categories/category-edit.html:14
+msgid "Back to Categories"
+msgstr "Обратно към категориите"
+
+#: templates/categories/category-create.html:31
+#: templates/categories/category-delete.html:35
+#: templates/categories/category-edit.html:31
+msgid "Category Name"
+msgstr "Име на категорията"
+
+#: templates/categories/category-delete.html:5
+#: templates/categories/category-delete.html:13
+msgid "Delete Category"
+msgstr "Изтрий категорията"
+
+#: templates/categories/category-delete.html:18
+#, python-format
+msgid ""
+"Are you sure you want to delete the category <strong>\"%(category_name)s\"</"
+"strong>? This action cannot be undone."
+msgstr ""
+"Сигурни ли сте, че искате да изтриете категорията "
+"<strong>\"%(category_name)s\"</strong>? Това действие е необратимо."
+
+#: templates/categories/category-delete.html:58
+#: templates/tags/tag-delete.html:58
+msgid "Confirm Delete"
+msgstr "Потвърди изтриването"
+
+#: templates/categories/category-edit.html:5
+#: templates/categories/category-edit.html:13
+msgid "Edit Category"
+msgstr "Редактирай категорията"
+
+#: templates/categories/category-list.html:16
+msgid "Browse all categories."
+msgstr "Разгледай всички категории."
+
+#: templates/categories/category-list.html:35 templates/tags/tag-list.html:35
+msgid "View Articles"
+msgstr "Виж статиите"
+
+#: templates/categories/category-list.html:56
+msgid "No categories yet."
+msgstr "Все още няма категории."
+
+#: templates/categories/category-list.html:59
+msgid "Create your first category to organize articles."
+msgstr "Създайте първата си категория, за да организирате статиите."
+
+#: templates/common/about.html:5 templates/common/about.html:11
+#: templates/common/partials/nav.html:59
+msgid "About Us"
+msgstr "За нас"
+
+#: templates/common/about.html:14
+msgid "BalkanPress: Your Source, Your Voice."
+msgstr "BalkanPress: Вашият източник, вашият глас."
+
+#: templates/common/about.html:14
+msgid ""
+"We are a next-generation news platform built for the modern reader. "
+"BalkanPress combines comprehensive reporting with a structured approach to "
+"content, utilizing smart tags and categories to bring you relevant articles "
+"instantly."
+msgstr ""
+"Ние сме новинарска платформа от ново поколение, създадена за съвременния "
+"читател. BalkanPress съчетава задълбоченото отразяване със структуриран "
+"подход към съдържанието, използвайки интелигентни тагове и категории, за да "
+"ви представя актуални статии мигновено."
+
+#: templates/common/about.html:14
+msgid "Our mission:"
+msgstr "Нашата мисия:"
+
+#: templates/common/about.html:14
+msgid "Delivering clarity in a complex world."
+msgstr "Да носим яснота в един сложен свят."
+
+#: templates/common/about.html:14
+msgid "Vision:"
+msgstr "Визия:"
+
+#: templates/common/about.html:14
+msgid "To be the leading platform for interactive and accessible journalism."
+msgstr "Да бъдем водещата платформа за интерактивна и достъпна журналистика."
+
+#: templates/common/errors/404.html:7
+msgid "The page you are looking for does not exist."
+msgstr "Страницата, която търсите, не съществува."
+
+#: templates/common/errors/404.html:9 templates/common/errors/500.html:10
+msgid "Back to home"
+msgstr "Към началната страница"
+
+#: templates/common/errors/500.html:7
+msgid "Something went wrong on our side."
+msgstr "Възникна грешка при нас."
+
+#: templates/common/errors/500.html:8
+msgid "Please try again in a moment."
+msgstr "Моля, опитайте отново след малко."
+
+#: templates/common/partials/_weather.html:4
+msgid "Weather (Bulgaria)"
+msgstr "Времето (България)"
+
+#: templates/common/partials/_weather.html:5
+msgid "Loading city..."
+msgstr "Зареждане на град..."
+
+#: templates/common/partials/_weather.html:8
+msgid "Loading current weather..."
+msgstr "Зареждане на текущото време..."
+
+#: templates/common/partials/_weather.html:12
+msgid "Loading forecast..."
+msgstr "Зареждане на прогнозата..."
+
+#: templates/common/partials/_weather.html:17
+msgid "Clear sky"
+msgstr "Ясно небе"
+
+#: templates/common/partials/_weather.html:18
+msgid "Mainly clear"
+msgstr "Предимно ясно"
+
+#: templates/common/partials/_weather.html:19
+msgid "Partly cloudy"
+msgstr "Променлива облачност"
+
+#: templates/common/partials/_weather.html:20
+msgid "Overcast"
+msgstr "Облачно"
+
+#: templates/common/partials/_weather.html:21
+msgid "Fog"
+msgstr "Мъгла"
+
+#: templates/common/partials/_weather.html:22
+msgid "Rime fog"
+msgstr "Скрежна мъгла"
+
+#: templates/common/partials/_weather.html:23
+msgid "Light drizzle"
+msgstr "Слаб ръмеж"
+
+#: templates/common/partials/_weather.html:24
+msgid "Drizzle"
+msgstr "Ръмеж"
+
+#: templates/common/partials/_weather.html:25
+msgid "Dense drizzle"
+msgstr "Гъст ръмеж"
+
+#: templates/common/partials/_weather.html:26
+msgid "Freezing drizzle"
+msgstr "Замръзващ ръмеж"
+
+#: templates/common/partials/_weather.html:27
+msgid "Dense freezing drizzle"
+msgstr "Гъст замръзващ ръмеж"
+
+#: templates/common/partials/_weather.html:28
+msgid "Slight rain"
+msgstr "Слаб дъжд"
+
+#: templates/common/partials/_weather.html:29
+msgid "Rain"
+msgstr "Дъжд"
+
+#: templates/common/partials/_weather.html:30
+msgid "Heavy rain"
+msgstr "Силен дъжд"
+
+#: templates/common/partials/_weather.html:31
+msgid "Freezing rain"
+msgstr "Замръзващ дъжд"
+
+#: templates/common/partials/_weather.html:32
+msgid "Heavy freezing rain"
+msgstr "Силен замръзващ дъжд"
+
+#: templates/common/partials/_weather.html:33
+msgid "Slight snow"
+msgstr "Слаб сняг"
+
+#: templates/common/partials/_weather.html:34
+msgid "Snow"
+msgstr "Сняг"
+
+#: templates/common/partials/_weather.html:35
+msgid "Heavy snow"
+msgstr "Силен сняг"
+
+#: templates/common/partials/_weather.html:36
+msgid "Snow grains"
+msgstr "Снежни зърна"
+
+#: templates/common/partials/_weather.html:37
+msgid "Rain showers"
+msgstr "Краткотраен дъжд"
+
+#: templates/common/partials/_weather.html:38
+msgid "Heavy rain showers"
+msgstr "Силен краткотраен дъжд"
+
+#: templates/common/partials/_weather.html:39
+msgid "Violent rain showers"
+msgstr "Пороен дъжд"
+
+#: templates/common/partials/_weather.html:40
+msgid "Snow showers"
+msgstr "Краткотраен сняг"
+
+#: templates/common/partials/_weather.html:41
+msgid "Heavy snow showers"
+msgstr "Силен краткотраен сняг"
+
+#: templates/common/partials/_weather.html:42
+msgid "Thunderstorm"
+msgstr "Гръмотевична буря"
+
+#: templates/common/partials/_weather.html:43
+msgid "Thunderstorm with hail"
+msgstr "Гръмотевична буря с градушка"
+
+#: templates/common/partials/_weather.html:44
+msgid "Strong thunderstorm with hail"
+msgstr "Силна гръмотевична буря с градушка"
+
+#: templates/common/partials/_weather.html:45
+msgid "Unknown"
+msgstr "Неизвестно"
+
+#: templates/common/partials/_weather.html:46
+msgid "Now:"
+msgstr "Сега:"
+
+#: templates/common/partials/_weather.html:47
+msgid "Tomorrow:"
+msgstr "Утре:"
+
+#: templates/common/partials/_weather.html:48
+msgid "Weather data is currently unavailable."
+msgstr "Данните за времето в момента не са налични."
+
+#: templates/common/partials/_weather.html:49
+msgid "Please try again later."
+msgstr "Моля, опитайте отново по-късно."
+
+#: templates/common/partials/nav.html:7
+msgid "BalkanPress logo"
+msgstr "Лого на BalkanPress"
+
+#: templates/common/partials/nav.html:51
+msgid "Admin"
+msgstr "Админ"
+
+#: templates/common/partials/nav.html:77
+msgid "Select language"
+msgstr "Избери език"
+
+#: templates/tags/tag-create.html:5 templates/tags/tag-create.html:13
+#: templates/tags/tag-list.html:20 templates/tags/tag-list.html:62
+msgid "Create Tag"
+msgstr "Създай таг"
+
+#: templates/tags/tag-create.html:14 templates/tags/tag-delete.html:14
+#: templates/tags/tag-edit.html:14
+msgid "Back to Tags"
+msgstr "Обратно към таговете"
+
+#: templates/tags/tag-create.html:31 templates/tags/tag-delete.html:35
+#: templates/tags/tag-edit.html:31
+msgid "Tag Name"
+msgstr "Име на тага"
+
+#: templates/tags/tag-delete.html:5 templates/tags/tag-delete.html:13
+msgid "Delete Tag"
+msgstr "Изтрий тага"
+
+#: templates/tags/tag-delete.html:18
+#, python-format
+msgid ""
+"Are you sure you want to delete the tag <strong>\"#%(tag_name)s\"</strong>? "
+"This action cannot be undone."
+msgstr ""
+"Сигурни ли сте, че искате да изтриете тага <strong>\"#%(tag_name)s\"</"
+"strong>? Това действие е необратимо."
+
+#: templates/tags/tag-edit.html:5 templates/tags/tag-edit.html:13
+msgid "Edit Tag"
+msgstr "Редактирай тага"
+
+#: templates/tags/tag-list.html:16
+msgid "Browse all tags."
+msgstr "Разгледай всички тагове."
+
+#: templates/tags/tag-list.html:56
+msgid "No tags yet."
+msgstr "Все още няма тагове."
+
+#: templates/tags/tag-list.html:59
+msgid "Create your first tag to classify articles"
+msgstr "Създайте първия си таг, за да класифицирате статиите"
