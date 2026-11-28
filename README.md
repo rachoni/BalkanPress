@@ -29,6 +29,7 @@ BalkanPress is a production-ready news and blogging platform built with Django. 
 - Optimised querysets (select_related, prefetch_related)
 - REST API (articles, categories, tags) with JWT authentication
 - Custom error pages (404, 500)
+- Internationalization (i18n) with Django's translation framework
 
 ---
 
@@ -116,6 +117,12 @@ BalkanPress/
 │   ├── settings.py
 │   ├── urls.py
 │   └── wsgi.py
+├── LICENSE
+├── locale/
+│   └── bg/
+│       └── LC_MESSAGES/
+│           ├── django.mo
+│           └── django.po
 ├── media/
 ├── staticfiles/
 │   ├── css/
@@ -157,6 +164,20 @@ BalkanPress/
 ├── README.md
 └── requirements.txt
 ```
+
+---
+
+## Internationalization (i18n)
+
+BalkanPress uses Django's internationalization framework to support translated interface text.
+
+- `LANGUAGE_CODE` sets Bulgarian (`bg`) as the default language.
+- `LANGUAGES` defines the configured language choices: Bulgarian, English, Russian, Turkish, Greek, Romanian, Serbian, Serbian (Latin), Macedonian, Ukrainian, French, German, Italian, and Spanish.
+- Django's `{% translate %}` template tag marks interface strings for translation.
+- `LOCALE_PATHS` points to the project-level `locale/` directory.
+- The Bulgarian translation catalog is stored in `locale/bg/LC_MESSAGES/django.po` and its compiled version in `django.mo`.
+
+The Bulgarian catalog is currently included in the repository; configuring a language in `LANGUAGES` does not by itself mean that a completed translation catalog exists for that language.
 
 ---
 
